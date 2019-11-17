@@ -12,7 +12,7 @@ Als Herz der Olero Plattform dient ein [NodeMCU ESP8266-12E](https://de.wikipedi
 
 Für die Stromversorgung aus dem LEGO sowie die Ansteuerung der LEGO Power Motors werden die Stecker der LEGO Power Functions verwendet. Diese Unterscheidung ist aus zwei Gründen sinnvoll: einerseits können so der LEGO Power Block sowie die LEGO Motoren direkt verwendet werden, andererseits unterscheidet sich so die 9V Betriebsspannung der Batterie und der Motoren von der 5V Betriebsspannung der Elektronikkomponenten und können nicht versehentlich vertauscht werden.
 
-[[Mehr zum Thema Elektronik...|de/Elektronik]]
+[[Mehr zum Thema Elektronik...|de_elektronik]]
 
 ## Die Software
 
@@ -20,10 +20,10 @@ Olero zielt auf Kinder ab, für die textbasierte Programmiersprachen wie C/C++ o
 
 Programmiert wird im Web Browser, indem man sich direkt auf die Webseite des Olero Hub verbindet. Es ist also keine Installation zusätzlicher Software erforderlich.
 
-[[Mehr zum Thema Software...|de/Software]]
+[[Mehr zum Thema Software...|de_software]]
 
 ## Die Bausteine
 
 Olero verwendet LEGO Technik kompatible Bausteine, welche die elektronischen Komponenten enthalten. Dazu bietet Olero für alle Module 3D Druckvorlagen, die mit einem herkömmlichen 3D Drucker zuhause oder in einem Maker Lab selbst gedruckt werden können.
 
-[[Mehr zum Thema Bausteine...|de/Bausteine]]
+[[Mehr zum Thema Bausteine...|de_bausteine]]
