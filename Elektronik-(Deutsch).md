@@ -11,7 +11,7 @@ Folgende Module sind vorgesehen:
 
 Sensoren:
   * Abstandssensor mit [GY-VL53L0XV2 Chip](https://www.amazon.de/VL53L0X-Flight-Ranging-Distance-GY-VL53L0XV2/dp/B07RKXRZWX/ref=sr_1_1?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91) (Laser Abstandsmesser)
-  * Sound Detection Sensor mit [KY-037 Chip](https://www.amazon.de/gp/product/B07JZBL8L5/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
+  * Sound Detection Sensor mit [KY-037 Chip](https://www.amazon.de/gp/product/B07JZBL8L5/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1)
   * Farb- und Bewegungssensor mit [APDS-9960](https://www.amazon.de/gp/product/B07DK1QKK3/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
 
 
