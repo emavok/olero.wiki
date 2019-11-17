@@ -1,1 +1,1 @@
-# Software Architektur
+# Software der Olero Plattform
