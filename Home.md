@@ -2,6 +2,6 @@
 
 I aim to create this Wiki in both English and German. See corresponding start pages:
 
-[[Startseite (Deutsch)|de/Home]]
+[[Startseite (Deutsch)|de_home]]
 
-[[Start page (English)|en/Home]]
+[[Start page (English)|en_home]]
