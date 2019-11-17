@@ -1,4 +1,4 @@
-Das Open Lego Robotik Projekt
+Die Open Lego Robotik Plattform
 
 # Willkommen im Wiki der Olero Plattform
 
