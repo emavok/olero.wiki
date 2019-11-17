@@ -1,10 +1,10 @@
-# Olero Projekt
+Das Open Lego Robotik Projekt
 
-  Das Open Lego Robotik Projekt
+# Willkommen im Wiki der Olero Plattform
 
 ### Die Idee
 
-Olero ist kompatibel zu LEGO Technik (c) und bietet Kindern einen einfachen Einstieg in die Welt der Robotik und des Programmierens. Inspiriert von der Maker Szene setzt Olero dabei auf kostengünstige elektronische Standardkomponenten, Bausteine aus dem 3D Drucker und kindgerechte Programmierung mittels Block-basierter Programmiersprache.
+Ziel der Open Source Olero Plattform ist ein einfacher Einstieg für Kinder in die Welt der Robotik und des Programmierens auf Basis von LEGO Technik, angelehnt an das offizielle LEGO Mindstorms Produkt. Inspiriert von der Maker Szene setzt Olero dabei auf kostengünstige elektronische Standardkomponenten, LEGO Technik kompatible Bausteine aus dem 3D Drucker und kindgerechte Programmierung mittels visueller Block-basierter Programmiersprache.
 
 ## Die Elektronik
 
