@@ -1,1 +1,8 @@
-# Software der Olero Plattform
+Olero zielt auf Kinder ab, für die textbasierte Programmiersprachen wie C/C++ oder Lua noch zu komplex sind. Daher setzt Olero auf die visuelle Block-basierte Programmiersprache [Blockly](https://developers.google.com/blockly) von Google. Blockly bildet alle Programmierkonstrukte wie Verzweigungen, Schleifen, Variablen, Operatoren, usw. als farbige Blöcke ab, welche aneinander gesteckt werden können. Um die Funktionen von Olero verwenden zu können wird Blockly um spezielle Robotik Blöcke erweitert. Blockly wird bereits von vielen edukativen Programmen wie [Scratch](https://scratch.mit.edu/) verwendet und ähnelt auch jener visuellen Programmiersprache, wie sie von LEGO selbst in ihrem Robotik Produkt BOOST verwendet wird.
+
+Programmiert wird im Web Browser, indem man sich direkt auf die Webseite des Olero Hub verbindet. Es ist also keine Installation zusätzlicher Software erforderlich.
+
+Der ESP spannt ein eigenes WLAN auf, in das man sich mit z.B. einem Laptop verbinden kann. Der ESP betreibt zusätzlich einen Web Server, welcher unter der [mDNS](https://en.wikipedia.org/wiki/Multicast_DNS) Adresse http://openstorm.local erreichbar ist. Die Webseite bietet die Möglichkeit, neue Programme mit Blockly zu erstellen, zu speichern (auf dem ESP oder in der Cloud), bestehende Programme zu laden und zu aktivieren.
+
+Damit das funktioniert, erstellt die Webseite aus dem Blockly Programm einen [Lua](https://de.wikipedia.org/wiki/Lua) Code. Dieser Lua Code wird dann mittels Lua Interpreter auf dem ESP ausgeführt. Zugriff auf die elektronischen Module erhält Lua über die [LuaBridge](https://github.com/vinniefalco/LuaBridge), wodurch es möglich ist aus Lua heraus spezifische C Funktionen aufzurufen. Auf unterster Ebene kommen dabei die in C geschriebenen [Arduino](https://www.arduino.cc/) Libraries der einzelnen elektronischen Komponenten zum Einsatz.
+
